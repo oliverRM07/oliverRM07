@@ -1,16 +1,25 @@
-## Hi there 👋
+## ¡Hola! Soy Oliver Ramírez
 
-<!--
-**oliverRM07/oliverRM07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Gmail](https://shields.io)](mailto:ramirezoliver455@gmail.com)
+[![GitHub](https://shields.io)](https://github.com/oliverRM07)
 
-Here are some ideas to get you started:
+- Estudiante de **Desarrollo de Software Multiplataforma**
+- Enfocado en desarrollo web, lógica de programación y bases de datos.
+- Actualmente mejorando mis habilidades en JavaScript y arquitectura de software.
+- Contáctame en: **ramirezoliver455@gmail.com**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologías y Herramientas
+
+* **Lenguajes:** `Python`, `JavaScript`, `C++`
+* **Frontend:** `HTML5`, `CSS3`
+* **Bases de Datos:** `MySQL`
+
+### Proyecto Destacado
+
+#### **HYDROSYSTEM**
+Sistema inteligente para control de riego en parcelas. 
+App móvil que ayuda en los cálculos referentes a los m³ que utilizan las personas para regar un ejido Agrícola mediante
+lectura inicial y final del medidor.
+
+* **Tecnologías usadas:** Flutter, MySQL, API
+* [Ver código en GitHub](https://github.com/oliverRM07/HydroSystem)
